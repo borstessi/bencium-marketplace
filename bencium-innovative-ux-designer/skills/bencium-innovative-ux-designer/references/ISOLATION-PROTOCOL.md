@@ -60,11 +60,11 @@ Extract the constraint, then close the source. Do not inherit its typography, sp
 
 Round one may use an existing font because typography must be seen to judge a direction. Follow this order:
 
-1. Derive the required behavior before browsing: languages, glyph coverage, width, contrast, rhythm, weight range, optical sizes, technical formats, medium, licensing scope, and budget.
+1. Derive the required behavior before browsing: languages, glyph coverage, width, contrast, rhythm, weight range, optical sizes, technical formats, medium, licensing scope, and budget. Functional requirements come first: if the content shows counts, prices, times, or dates that change in place, the font needs tabular figures (the `tnum` feature or tabular default figures), otherwise the text shifts sideways as digits change; check the glyphs the copy needs, such as the capital sharp s (ẞ) for German uppercase. A font that fails a functional requirement is out before its form is judged.
 2. Reversible use of a clearly licensed open-source font may proceed without a preliminary question when no account, purchase, license acceptance, or redistribution risk is involved. Ask once before any paid acquisition, trial agreement, account creation, license acceptance, or other commitment.
 3. Search independent foundries and libraries in Spain, Greece, Central and Eastern Europe, Latin America, the Netherlands, Scandinavia, Switzerland, the United Kingdom, and independent United States studios. Include both independent open-source libraries and paid foundries.
 4. Treat geography as a discovery route, never as proof of quality or a shortcut to a regional look.
-5. Exclude Google Fonts. Do not use a typeface because it appears unusual in a catalogue.
+5. Exclude Google Fonts, unless the project fixes the font source (see "Product interfaces" in SKILL.md). Do not use a typeface because it appears unusual in a catalogue.
 6. Verify the primary source, designer or foundry, license, price, allowed uses, formats, language coverage, variable-font support, webfont terms, and redistribution restrictions.
 7. Record the licensing facts in the direction capsule. Reveal them after the first visual response and before any paid acquisition. Do not buy, download, embed, copy, or redistribute a paid font without explicit approval.
 8. Keep a fallback path if acquisition is declined. A fallback may preserve functional metrics temporarily, but it is not proof of the final typography.

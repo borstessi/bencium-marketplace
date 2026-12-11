@@ -80,6 +80,17 @@ Record only the evidence already available and an internal design premise. Do no
 
 If the user asks for an ordinary implementation of an already committed system, use that system and skip concept creation.
 
+Before round one, settle what the human expects to see. Round one delivers typography studies: type, flat color, and space, without imagery, surfaces, or states. A product owner who expects complete screens with photos, buttons, and states reads ten typography studies as unformatted text, not as design. When the brief describes a product interface and does not say which of the two it wants, make this the one question you ask before round one: "Typography studies first, or complete screens?" If the answer is complete screens, this skill is the wrong tool for the first round; say so and stop.
+
+### Product interfaces
+
+When the human wants typography studies for a product interface (a page with actions, lists, inputs, or states), the round-one laws stay in force with four bounded adjustments. Record each one in the capsule's deviation table (below).
+
+- **Controls as type.** Required actions, list rows, and inputs may appear as typeset text: a label set in its own weight, case, size, or color. No surface, border, or shape. Size the text block of every action to the platform's minimum touch target (48 CSS px on touch devices).
+- **Themes the product has.** If the product ships more than one theme (for example light and dark), each direction may show each theme as its own flat ground with its own text colors. The ten directions still differ in every theme.
+- **Focus ring.** A visible keyboard focus indicator is allowed on actions. It is an accessibility boundary (law 9), not decoration.
+- **Project font source.** When the project fixes the font source (for example one approved web font service), that constraint replaces the exclusions of the controlled font exception. It narrows the search; it is not a creative reference.
+
 ## Seal the studio
 
 Declare the allowed evidence and prohibited sources. Stop browsing contemporary design. Functional research may establish facts, constraints, availability, licensing, or compatibility, but it must not become a visual reference hunt.
@@ -120,6 +131,7 @@ Create a concise concept capsule alongside every direction. Record:
 - the signature typographic relationship;
 - the elements that must remain invariant if the direction continues;
 - provisional assumptions and unresolved risks;
+- a deviation table with one row per rule of this skill the direction did not follow: the rule, what the direction did instead, and the brief requirement or project constraint that forced it. Write "none" when there is no deviation;
 - a short instruction for translating the direction into concrete Round 2 artifacts without normalizing it.
 
 The capsule is operational context, not sales copy. Do not give the direction a style name, invoke prestige, claim meaning that is not grounded in evidence, or use confident prose to compensate for weak visual work.
@@ -161,7 +173,7 @@ Create `A.html` through `J.html` and a neutral `index.html`, then link the actua
 
 Stop after source-level validation. Do not open the HTML yourself or use Claude in Chrome, Chrome, browser automation, Computer Use, Playwright, Puppeteer, screenshots, image analysis, or any rendering tool to inspect or compare A through J. Do not claim that typography, composition, legibility, optical balance, or visual independence passed inspection. Those are human judgements.
 
-Do not show code, a written premise, a style label, a font name, a reference, or a persuasive explanation before the human reacts. Do not stage the directions as buttons, forms, cards, navigation, dashboards, landing-page sections, device mockups, fake product controls, posters, illustrations, scenes, logos, or production mockups. Do not claim production readiness.
+Do not show code, a written premise, a style label, a font name, a reference, or a persuasive explanation before the human reacts. Do not stage the directions as buttons, forms, cards, navigation, dashboards, landing-page sections, device mockups, fake product controls, posters, illustrations, scenes, logos, or production mockups. The typeset actions of a product interface (see "Product interfaces") are the one exception. Do not claim production readiness.
 
 Ask for the human's immediate visual response: which direction stays in memory, what feels alive, what feels false, and whether one deserves to continue. Explicitly tell them that they do not have to choose from this set: if none deserves commitment, they may reject all ten and ask for another ten. There is no fixed limit to the number of ten-direction rounds.
 
